@@ -1,4 +1,4 @@
-# sandbox_telemetry_parse — 2026-11-29 16:18:32 CET
+# sandbox_telemetry_parse — 2026-11-29 16:18:58 CET
 - Log: `/tmp/sand-box-telemetry.log` bytes=1464362 lines=3243
 ## kind counts
 | kind | count |
