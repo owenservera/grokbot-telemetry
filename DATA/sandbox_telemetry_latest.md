@@ -1,9 +1,9 @@
-# sandbox_telemetry_parse — 2026-12-01 16:31:30 CET
-- Log: `/tmp/sand-box-telemetry.log` bytes=2392334 lines=5296
+# sandbox_telemetry_parse — 2026-12-01 16:33:27 CET
+- Log: `/tmp/sand-box-telemetry.log` bytes=2393240 lines=5298
 ## kind counts
 | kind | count |
 |------|------:|
-| `memory_sample` | 5286 |
+| `memory_sample` | 5288 |
 | `egress_tunnel` | 5 |
 | `boot_stage` | 4 |
 | `host_boot_fetch` | 1 |
@@ -44,25 +44,25 @@
 
 | key | types |
 |-----|-------|
-| `chromeBrowserPssKb` | {'int': 5286} |
-| `chromeGpuPssKb` | {'int': 5286} |
-| `chromeOtherPssKb` | {'int': 5286} |
-| `chromeProcesses` | {'int': 5286} |
-| `chromeProfiles` | {'int': 5286} |
-| `chromeRendererMaxPssKb` | {'int': 5286} |
-| `chromeRendererPssKb` | {'int': 5286} |
-| `chromeRenderers` | {'int': 5286} |
-| `chromeTabs` | {'int': 5286} |
-| `chromeTabsProbedProfiles` | {'int': 5286} |
-| `chromeUtilityPssKb` | {'int': 5286} |
-| `desktopPssKb` | {'int': 5286} |
-| `hostPssKb` | {'int': 5286} |
-| `kind` | {'str': 5286} |
-| `memAvailableKb` | {'int': 5286} |
-| `memTotalKb` | {'int': 5286} |
-| `otherPssKb` | {'int': 5286} |
-| `processes` | {'int': 5286} |
-| `pssFallbackProcesses` | {'int': 5286} |
+| `chromeBrowserPssKb` | {'int': 5288} |
+| `chromeGpuPssKb` | {'int': 5288} |
+| `chromeOtherPssKb` | {'int': 5288} |
+| `chromeProcesses` | {'int': 5288} |
+| `chromeProfiles` | {'int': 5288} |
+| `chromeRendererMaxPssKb` | {'int': 5288} |
+| `chromeRendererPssKb` | {'int': 5288} |
+| `chromeRenderers` | {'int': 5288} |
+| `chromeTabs` | {'int': 5288} |
+| `chromeTabsProbedProfiles` | {'int': 5288} |
+| `chromeUtilityPssKb` | {'int': 5288} |
+| `desktopPssKb` | {'int': 5288} |
+| `hostPssKb` | {'int': 5288} |
+| `kind` | {'str': 5288} |
+| `memAvailableKb` | {'int': 5288} |
+| `memTotalKb` | {'int': 5288} |
+| `otherPssKb` | {'int': 5288} |
+| `processes` | {'int': 5288} |
+| `pssFallbackProcesses` | {'int': 5288} |
 
 ## redaction summary
 
