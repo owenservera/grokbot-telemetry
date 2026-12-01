@@ -1,11 +1,11 @@
-# sandbox_telemetry_parse — 2026-12-01 16:08:22 CET
-- Log: `/tmp/sand-box-telemetry.log` bytes=2383128 lines=5274
+# sandbox_telemetry_parse — 2026-12-01 16:11:21 CET
+- Log: `/tmp/sand-box-telemetry.log` bytes=2384633 lines=5279
 ## kind counts
 | kind | count |
 |------|------:|
-| `memory_sample` | 5266 |
+| `memory_sample` | 5269 |
+| `egress_tunnel` | 5 |
 | `boot_stage` | 4 |
-| `egress_tunnel` | 3 |
 | `host_boot_fetch` | 1 |
 
 ## schema (key → value types) by kind
@@ -22,11 +22,11 @@
 
 | key | types |
 |-----|-------|
-| `attempt` | {'int': 3} |
-| `exitStatus` | {'int': 1} |
-| `kind` | {'str': 3} |
-| `outcome` | {'str': 3} |
-| `runtimeS` | {'int': 1} |
+| `attempt` | {'int': 5} |
+| `exitStatus` | {'int': 2} |
+| `kind` | {'str': 5} |
+| `outcome` | {'str': 5} |
+| `runtimeS` | {'int': 2} |
 
 ### `host_boot_fetch`
 
@@ -44,25 +44,25 @@
 
 | key | types |
 |-----|-------|
-| `chromeBrowserPssKb` | {'int': 5266} |
-| `chromeGpuPssKb` | {'int': 5266} |
-| `chromeOtherPssKb` | {'int': 5266} |
-| `chromeProcesses` | {'int': 5266} |
-| `chromeProfiles` | {'int': 5266} |
-| `chromeRendererMaxPssKb` | {'int': 5266} |
-| `chromeRendererPssKb` | {'int': 5266} |
-| `chromeRenderers` | {'int': 5266} |
-| `chromeTabs` | {'int': 5266} |
-| `chromeTabsProbedProfiles` | {'int': 5266} |
-| `chromeUtilityPssKb` | {'int': 5266} |
-| `desktopPssKb` | {'int': 5266} |
-| `hostPssKb` | {'int': 5266} |
-| `kind` | {'str': 5266} |
-| `memAvailableKb` | {'int': 5266} |
-| `memTotalKb` | {'int': 5266} |
-| `otherPssKb` | {'int': 5266} |
-| `processes` | {'int': 5266} |
-| `pssFallbackProcesses` | {'int': 5266} |
+| `chromeBrowserPssKb` | {'int': 5269} |
+| `chromeGpuPssKb` | {'int': 5269} |
+| `chromeOtherPssKb` | {'int': 5269} |
+| `chromeProcesses` | {'int': 5269} |
+| `chromeProfiles` | {'int': 5269} |
+| `chromeRendererMaxPssKb` | {'int': 5269} |
+| `chromeRendererPssKb` | {'int': 5269} |
+| `chromeRenderers` | {'int': 5269} |
+| `chromeTabs` | {'int': 5269} |
+| `chromeTabsProbedProfiles` | {'int': 5269} |
+| `chromeUtilityPssKb` | {'int': 5269} |
+| `desktopPssKb` | {'int': 5269} |
+| `hostPssKb` | {'int': 5269} |
+| `kind` | {'str': 5269} |
+| `memAvailableKb` | {'int': 5269} |
+| `memTotalKb` | {'int': 5269} |
+| `otherPssKb` | {'int': 5269} |
+| `processes` | {'int': 5269} |
+| `pssFallbackProcesses` | {'int': 5269} |
 
 ## redaction summary
 

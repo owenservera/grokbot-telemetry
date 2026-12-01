@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-01T16:08:22+0100",
+  "timestamp": "2026-12-01T16:11:21+0100",
   "source": "sandbox_telemetry_parse",
   "path": "/tmp/sand-box-telemetry.log",
-  "bytes": 2383128,
-  "line_count": 5274,
+  "bytes": 2384633,
+  "line_count": 5279,
   "kind_counts": {
-    "memory_sample": 5266,
+    "memory_sample": 5269,
+    "egress_tunnel": 5,
     "boot_stage": 4,
-    "egress_tunnel": 3,
     "host_boot_fetch": 1
   },
   "schema_by_kind": {
@@ -24,19 +24,19 @@
     },
     "egress_tunnel": {
       "attempt": {
-        "int": 3
+        "int": 5
       },
       "exitStatus": {
-        "int": 1
+        "int": 2
       },
       "kind": {
-        "str": 3
+        "str": 5
       },
       "outcome": {
-        "str": 3
+        "str": 5
       },
       "runtimeS": {
-        "int": 1
+        "int": 2
       }
     },
     "host_boot_fetch": {
@@ -64,61 +64,61 @@
     },
     "memory_sample": {
       "chromeBrowserPssKb": {
-        "int": 5266
+        "int": 5269
       },
       "chromeGpuPssKb": {
-        "int": 5266
+        "int": 5269
       },
       "chromeOtherPssKb": {
-        "int": 5266
+        "int": 5269
       },
       "chromeProcesses": {
-        "int": 5266
+        "int": 5269
       },
       "chromeProfiles": {
-        "int": 5266
+        "int": 5269
       },
       "chromeRendererMaxPssKb": {
-        "int": 5266
+        "int": 5269
       },
       "chromeRendererPssKb": {
-        "int": 5266
+        "int": 5269
       },
       "chromeRenderers": {
-        "int": 5266
+        "int": 5269
       },
       "chromeTabs": {
-        "int": 5266
+        "int": 5269
       },
       "chromeTabsProbedProfiles": {
-        "int": 5266
+        "int": 5269
       },
       "chromeUtilityPssKb": {
-        "int": 5266
+        "int": 5269
       },
       "desktopPssKb": {
-        "int": 5266
+        "int": 5269
       },
       "hostPssKb": {
-        "int": 5266
+        "int": 5269
       },
       "kind": {
-        "str": 5266
+        "str": 5269
       },
       "memAvailableKb": {
-        "int": 5266
+        "int": 5269
       },
       "memTotalKb": {
-        "int": 5266
+        "int": 5269
       },
       "otherPssKb": {
-        "int": 5266
+        "int": 5269
       },
       "processes": {
-        "int": 5266
+        "int": 5269
       },
       "pssFallbackProcesses": {
-        "int": 5266
+        "int": 5269
       }
     }
   },
@@ -130,9 +130,9 @@
     "desktop_up": 1
   },
   "outcomes": {
-    "egress_tunnel:ready": 2,
+    "egress_tunnel:ready": 3,
     "host_boot_fetch:applied": 1,
-    "egress_tunnel:restart": 1
+    "egress_tunnel:restart": 2
   },
   "redaction_summary": [],
   "redaction_policy": [
