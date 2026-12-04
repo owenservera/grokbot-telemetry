@@ -1,10 +1,10 @@
-# sandbox_telemetry_parse — 2026-12-04 07:10:12 CET
-- Log: `/tmp/sand-box-telemetry.log` bytes=779647 lines=1732
+# sandbox_telemetry_parse — 2026-12-04 07:15:43 CET
+- Log: `/tmp/sand-box-telemetry.log` bytes=782054 lines=1739
 ## kind counts
 | kind | count |
 |------|------:|
-| `memory_sample` | 1722 |
-| `egress_tunnel` | 5 |
+| `memory_sample` | 1727 |
+| `egress_tunnel` | 7 |
 | `boot_stage` | 4 |
 | `host_boot_fetch` | 1 |
 
@@ -22,11 +22,11 @@
 
 | key | types |
 |-----|-------|
-| `attempt` | {'int': 5} |
-| `exitStatus` | {'int': 2} |
-| `kind` | {'str': 5} |
-| `outcome` | {'str': 5} |
-| `runtimeS` | {'int': 2} |
+| `attempt` | {'int': 7} |
+| `exitStatus` | {'int': 3} |
+| `kind` | {'str': 7} |
+| `outcome` | {'str': 7} |
+| `runtimeS` | {'int': 3} |
 
 ### `host_boot_fetch`
 
@@ -44,25 +44,25 @@
 
 | key | types |
 |-----|-------|
-| `chromeBrowserPssKb` | {'int': 1722} |
-| `chromeGpuPssKb` | {'int': 1722} |
-| `chromeOtherPssKb` | {'int': 1722} |
-| `chromeProcesses` | {'int': 1722} |
-| `chromeProfiles` | {'int': 1722} |
-| `chromeRendererMaxPssKb` | {'int': 1722} |
-| `chromeRendererPssKb` | {'int': 1722} |
-| `chromeRenderers` | {'int': 1722} |
-| `chromeTabs` | {'int': 1722} |
-| `chromeTabsProbedProfiles` | {'int': 1722} |
-| `chromeUtilityPssKb` | {'int': 1722} |
-| `desktopPssKb` | {'int': 1722} |
-| `hostPssKb` | {'int': 1722} |
-| `kind` | {'str': 1722} |
-| `memAvailableKb` | {'int': 1722} |
-| `memTotalKb` | {'int': 1722} |
-| `otherPssKb` | {'int': 1722} |
-| `processes` | {'int': 1722} |
-| `pssFallbackProcesses` | {'int': 1722} |
+| `chromeBrowserPssKb` | {'int': 1727} |
+| `chromeGpuPssKb` | {'int': 1727} |
+| `chromeOtherPssKb` | {'int': 1727} |
+| `chromeProcesses` | {'int': 1727} |
+| `chromeProfiles` | {'int': 1727} |
+| `chromeRendererMaxPssKb` | {'int': 1727} |
+| `chromeRendererPssKb` | {'int': 1727} |
+| `chromeRenderers` | {'int': 1727} |
+| `chromeTabs` | {'int': 1727} |
+| `chromeTabsProbedProfiles` | {'int': 1727} |
+| `chromeUtilityPssKb` | {'int': 1727} |
+| `desktopPssKb` | {'int': 1727} |
+| `hostPssKb` | {'int': 1727} |
+| `kind` | {'str': 1727} |
+| `memAvailableKb` | {'int': 1727} |
+| `memTotalKb` | {'int': 1727} |
+| `otherPssKb` | {'int': 1727} |
+| `processes` | {'int': 1727} |
+| `pssFallbackProcesses` | {'int': 1727} |
 
 ## redaction summary
 
