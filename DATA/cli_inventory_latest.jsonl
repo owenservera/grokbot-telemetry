@@ -14,9 +14,9 @@
 {"timestamp": "2026-12-05T03:46:30+01:00", "source": "cli_inventory", "cli": "codex", "present": true, "path": "/home/box/.local/bin/codex", "version": "codex-cli 0.160.0 "}
 {"timestamp": "2026-12-05T03:46:30+01:00", "source": "cli_inventory", "cli": "grok", "present": true, "path": "/home/box/.local/bin/grok", "version": "grok 1.0.46 (2765805b9442) [stable] "}
 {"timestamp": "2026-12-05T03:46:30+01:00", "source": "cli_inventory", "cli": "opencode", "present": true, "path": "/home/box/.opencode/bin/opencode", "version": "opencode v2.2.0 "}
-{"timestamp": "2026-12-05T03:46:47+01:00", "source": "cli_inventory", "cli": "kilo", "present": false}
-{"timestamp": "2026-12-05T03:46:47+01:00", "source": "cli_inventory", "cli": "goose", "present": true, "path": "/home/box/.local/bin/goose", "version": " 1.53.0 "}
-{"timestamp": "2026-12-05T03:46:47+01:00", "source": "cli_inventory", "cli": "aider", "present": true, "path": "/home/box/.local/bin/aider", "version": "aider 0.86.2 "}
-{"timestamp": "2026-12-05T03:46:47+01:00", "source": "cli_inventory", "cli": "gemini", "present": false}
-{"timestamp": "2026-12-05T03:46:47+01:00", "source": "cli_inventory", "cli": "playwright", "present": false}
-{"timestamp": "2026-12-05T03:46:48+01:00", "source": "cli_inventory", "cli": "pnpm", "present": true, "path": "/usr/local/bin/pnpm", "version": "10.34.6 "}
+{"timestamp": "2026-12-05T03:46:53+01:00", "source": "cli_inventory", "cli": "kilo", "present": false}
+{"timestamp": "2026-12-05T03:46:53+01:00", "source": "cli_inventory", "cli": "goose", "present": true, "path": "/home/box/.local/bin/goose", "version": " 1.53.0 "}
+{"timestamp": "2026-12-05T03:46:55+01:00", "source": "cli_inventory", "cli": "aider", "present": true, "path": "/home/box/.local/bin/aider", "version": "aider 0.86.2 "}
+{"timestamp": "2026-12-05T03:46:55+01:00", "source": "cli_inventory", "cli": "gemini", "present": false}
+{"timestamp": "2026-12-05T03:46:55+01:00", "source": "cli_inventory", "cli": "playwright", "present": false}
+{"timestamp": "2026-12-05T03:46:55+01:00", "source": "cli_inventory", "cli": "pnpm", "present": true, "path": "/usr/local/bin/pnpm", "version": "10.34.6 "}
