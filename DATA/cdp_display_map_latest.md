@@ -1,4 +1,4 @@
-# CDP ↔ Fork ↔ display map — 2026-12-06 20:42:46 CET
+# CDP ↔ Fork ↔ display map — 2026-12-06 20:43:47 CET
 
 **Formula:** `CDP_port = 9222 + N for display :N / chrome-profile/Fork-N (observed)`
 
