@@ -16,6 +16,7 @@ DATA/always_on.log
 DATA/always_on.log.1
 DATA/always_on.pid
 DATA/.always_on.lock
+DATA/.run_all.lock
 # future timestamped snapshots stay local; *_latest.* files are what gets published
 DATA/exec_daemon_2*.jsonl
 DATA/cli_inventory_2*.jsonl
