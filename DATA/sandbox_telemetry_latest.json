@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-08T16:29:04+0100",
+  "timestamp": "2026-12-08T16:29:14+0100",
   "source": "sandbox_telemetry_parse",
   "path": "/tmp/sand-box-telemetry.log",
-  "bytes": 2835404,
-  "line_count": 6278,
+  "bytes": 2835459,
+  "line_count": 6279,
   "kind_counts": {
     "memory_sample": 6265,
-    "egress_tunnel": 8,
+    "egress_tunnel": 9,
     "boot_stage": 4,
     "host_boot_fetch": 1
   },
@@ -24,16 +24,16 @@
     },
     "egress_tunnel": {
       "attempt": {
-        "int": 8
+        "int": 9
       },
       "exitStatus": {
         "int": 4
       },
       "kind": {
-        "str": 8
+        "str": 9
       },
       "outcome": {
-        "str": 8
+        "str": 9
       },
       "runtimeS": {
         "int": 4
@@ -130,7 +130,7 @@
     "desktop_up": 1
   },
   "outcomes": {
-    "egress_tunnel:ready": 4,
+    "egress_tunnel:ready": 5,
     "host_boot_fetch:applied": 1,
     "egress_tunnel:restart": 4
   },
