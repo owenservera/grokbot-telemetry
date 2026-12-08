@@ -18,4 +18,4 @@ KINDS {'memory_sample': 5916, 'egress_tunnel': 7, 'boot_stage': 4, 'host_boot_fe
 CDP_ROWS 0
 DONE 2026-12-08 08:49:37 CET
 OK: sandbox_telemetry_parse.sh
-=== run_all end 2026-12-08 08:49:53 CET fail=0 ===
+=== run_all end 2026-12-08 08:51:20 CET fail=0 ===
