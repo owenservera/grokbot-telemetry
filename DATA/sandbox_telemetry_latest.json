@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-09T15:54:52+0100",
+  "timestamp": "2026-12-09T16:01:36+0100",
   "source": "sandbox_telemetry_parse",
   "path": "/tmp/sand-box-telemetry.log",
-  "bytes": 3290044,
-  "line_count": 7284,
+  "bytes": 3291403,
+  "line_count": 7287,
   "kind_counts": {
-    "memory_sample": 7270,
+    "memory_sample": 7273,
     "egress_tunnel": 9,
     "boot_stage": 4,
     "host_boot_fetch": 1
@@ -64,61 +64,61 @@
     },
     "memory_sample": {
       "chromeBrowserPssKb": {
-        "int": 7270
+        "int": 7273
       },
       "chromeGpuPssKb": {
-        "int": 7270
+        "int": 7273
       },
       "chromeOtherPssKb": {
-        "int": 7270
+        "int": 7273
       },
       "chromeProcesses": {
-        "int": 7270
+        "int": 7273
       },
       "chromeProfiles": {
-        "int": 7270
+        "int": 7273
       },
       "chromeRendererMaxPssKb": {
-        "int": 7270
+        "int": 7273
       },
       "chromeRendererPssKb": {
-        "int": 7270
+        "int": 7273
       },
       "chromeRenderers": {
-        "int": 7270
+        "int": 7273
       },
       "chromeTabs": {
-        "int": 7270
+        "int": 7273
       },
       "chromeTabsProbedProfiles": {
-        "int": 7270
+        "int": 7273
       },
       "chromeUtilityPssKb": {
-        "int": 7270
+        "int": 7273
       },
       "desktopPssKb": {
-        "int": 7270
+        "int": 7273
       },
       "hostPssKb": {
-        "int": 7270
+        "int": 7273
       },
       "kind": {
-        "str": 7270
+        "str": 7273
       },
       "memAvailableKb": {
-        "int": 7270
+        "int": 7273
       },
       "memTotalKb": {
-        "int": 7270
+        "int": 7273
       },
       "otherPssKb": {
-        "int": 7270
+        "int": 7273
       },
       "processes": {
-        "int": 7270
+        "int": 7273
       },
       "pssFallbackProcesses": {
-        "int": 7270
+        "int": 7273
       }
     }
   },
