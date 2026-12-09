@@ -1,0 +1,7 @@
+# DIFF sandbox telemetry + CDP — 2026-12-09 01:16:21 CET
+
+- kind_counts: `{"memory_sample": 6629, "egress_tunnel": 9, "boot_stage": 4, "host_boot_fetch": 1}`
+- log_bytes: 3000145
+- live CDP ports: []
+- formula: CDP_port = 9222 + N for display :N / chrome-profile/Fork-N (observed)
+- secrets: none copied
