@@ -1,11 +1,11 @@
-# exec_daemon_sample 2026-12-11 12:37:11 CET
+# exec_daemon_sample 2026-12-11 12:44:14 CET
 
 | pid | port | pty | display | agent | children |
 |-----|------|-----|---------|-------|----------|
 | 516 | 1337 | 1338 | :1 | ? (…) | 3 |
 
 ## Notes
-- Snapshot: `2026-12-11 12:37:11 CET`
-- JSONL: `/workspace/grokbot-telemetry/DATA/exec_daemon_20261211-123711.jsonl`
+- Snapshot: `2026-12-11 12:44:14 CET`
+- JSONL: `/workspace/grokbot-telemetry/DATA/exec_daemon_20261211-124414.jsonl`
 - Daemons found: 1
 - Auth tokens in argv replaced with [REDACTED]
