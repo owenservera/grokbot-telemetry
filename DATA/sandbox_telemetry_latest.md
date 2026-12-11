@@ -1,10 +1,10 @@
-# sandbox_telemetry_parse — 2026-12-11 23:51:41 CET
-- Log: `/tmp/sand-box-telemetry.log` bytes=4367300 lines=9838
+# sandbox_telemetry_parse — 2026-12-12 00:00:46 CET
+- Log: `/tmp/sand-box-telemetry.log` bytes=4369709 lines=9845
 ## kind counts
 | kind | count |
 |------|------:|
-| `memory_sample` | 9616 |
-| `store_fuse_start` | 204 |
+| `memory_sample` | 9621 |
+| `store_fuse_start` | 206 |
 | `egress_tunnel` | 13 |
 | `boot_stage` | 4 |
 | `host_boot_fetch` | 1 |
@@ -45,33 +45,33 @@
 
 | key | types |
 |-----|-------|
-| `chromeBrowserPssKb` | {'int': 9616} |
-| `chromeGpuPssKb` | {'int': 9616} |
-| `chromeOtherPssKb` | {'int': 9616} |
-| `chromeProcesses` | {'int': 9616} |
-| `chromeProfiles` | {'int': 9616} |
-| `chromeRendererMaxPssKb` | {'int': 9616} |
-| `chromeRendererPssKb` | {'int': 9616} |
-| `chromeRenderers` | {'int': 9616} |
-| `chromeTabs` | {'int': 9616} |
-| `chromeTabsProbedProfiles` | {'int': 9616} |
-| `chromeUtilityPssKb` | {'int': 9616} |
-| `desktopPssKb` | {'int': 9616} |
-| `hostPssKb` | {'int': 9616} |
-| `kind` | {'str': 9616} |
-| `memAvailableKb` | {'int': 9616} |
-| `memTotalKb` | {'int': 9616} |
-| `otherPssKb` | {'int': 9616} |
-| `processes` | {'int': 9616} |
-| `pssFallbackProcesses` | {'int': 9616} |
+| `chromeBrowserPssKb` | {'int': 9621} |
+| `chromeGpuPssKb` | {'int': 9621} |
+| `chromeOtherPssKb` | {'int': 9621} |
+| `chromeProcesses` | {'int': 9621} |
+| `chromeProfiles` | {'int': 9621} |
+| `chromeRendererMaxPssKb` | {'int': 9621} |
+| `chromeRendererPssKb` | {'int': 9621} |
+| `chromeRenderers` | {'int': 9621} |
+| `chromeTabs` | {'int': 9621} |
+| `chromeTabsProbedProfiles` | {'int': 9621} |
+| `chromeUtilityPssKb` | {'int': 9621} |
+| `desktopPssKb` | {'int': 9621} |
+| `hostPssKb` | {'int': 9621} |
+| `kind` | {'str': 9621} |
+| `memAvailableKb` | {'int': 9621} |
+| `memTotalKb` | {'int': 9621} |
+| `otherPssKb` | {'int': 9621} |
+| `processes` | {'int': 9621} |
+| `pssFallbackProcesses` | {'int': 9621} |
 
 ### `store_fuse_start`
 
 | key | types |
 |-----|-------|
-| `initialMountEmpty` | {'bool': 204} |
-| `kind` | {'str': 204} |
-| `source` | {'str': 204} |
+| `initialMountEmpty` | {'bool': 206} |
+| `kind` | {'str': 206} |
+| `source` | {'str': 206} |
 
 ## redaction summary
 
