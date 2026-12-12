@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-12T11:17:22+0100",
+  "timestamp": "2026-12-12T11:22:28+0100",
   "source": "sandbox_telemetry_parse",
   "path": "/tmp/sand-box-telemetry.log",
-  "bytes": 4556818,
-  "line_count": 10359,
+  "bytes": 4559530,
+  "line_count": 10365,
   "kind_counts": {
-    "memory_sample": 10015,
+    "memory_sample": 10021,
     "store_fuse_start": 326,
     "egress_tunnel": 13,
     "boot_stage": 4,
@@ -65,61 +65,61 @@
     },
     "memory_sample": {
       "chromeBrowserPssKb": {
-        "int": 10015
+        "int": 10021
       },
       "chromeGpuPssKb": {
-        "int": 10015
+        "int": 10021
       },
       "chromeOtherPssKb": {
-        "int": 10015
+        "int": 10021
       },
       "chromeProcesses": {
-        "int": 10015
+        "int": 10021
       },
       "chromeProfiles": {
-        "int": 10015
+        "int": 10021
       },
       "chromeRendererMaxPssKb": {
-        "int": 10015
+        "int": 10021
       },
       "chromeRendererPssKb": {
-        "int": 10015
+        "int": 10021
       },
       "chromeRenderers": {
-        "int": 10015
+        "int": 10021
       },
       "chromeTabs": {
-        "int": 10015
+        "int": 10021
       },
       "chromeTabsProbedProfiles": {
-        "int": 10015
+        "int": 10021
       },
       "chromeUtilityPssKb": {
-        "int": 10015
+        "int": 10021
       },
       "desktopPssKb": {
-        "int": 10015
+        "int": 10021
       },
       "hostPssKb": {
-        "int": 10015
+        "int": 10021
       },
       "kind": {
-        "str": 10015
+        "str": 10021
       },
       "memAvailableKb": {
-        "int": 10015
+        "int": 10021
       },
       "memTotalKb": {
-        "int": 10015
+        "int": 10021
       },
       "otherPssKb": {
-        "int": 10015
+        "int": 10021
       },
       "processes": {
-        "int": 10015
+        "int": 10021
       },
       "pssFallbackProcesses": {
-        "int": 10015
+        "int": 10021
       }
     },
     "store_fuse_start": {
