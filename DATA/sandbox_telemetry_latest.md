@@ -1,10 +1,10 @@
-# sandbox_telemetry_parse — 2026-12-12 14:28:07 CET
-- Log: `/tmp/sand-box-telemetry.log` bytes=4613318 lines=10509
+# sandbox_telemetry_parse — 2026-12-12 14:33:29 CET
+- Log: `/tmp/sand-box-telemetry.log` bytes=4616106 lines=10516
 ## kind counts
 | kind | count |
 |------|------:|
-| `memory_sample` | 10135 |
-| `store_fuse_start` | 356 |
+| `memory_sample` | 10141 |
+| `store_fuse_start` | 357 |
 | `egress_tunnel` | 13 |
 | `boot_stage` | 4 |
 | `host_boot_fetch` | 1 |
@@ -45,33 +45,33 @@
 
 | key | types |
 |-----|-------|
-| `chromeBrowserPssKb` | {'int': 10135} |
-| `chromeGpuPssKb` | {'int': 10135} |
-| `chromeOtherPssKb` | {'int': 10135} |
-| `chromeProcesses` | {'int': 10135} |
-| `chromeProfiles` | {'int': 10135} |
-| `chromeRendererMaxPssKb` | {'int': 10135} |
-| `chromeRendererPssKb` | {'int': 10135} |
-| `chromeRenderers` | {'int': 10135} |
-| `chromeTabs` | {'int': 10135} |
-| `chromeTabsProbedProfiles` | {'int': 10135} |
-| `chromeUtilityPssKb` | {'int': 10135} |
-| `desktopPssKb` | {'int': 10135} |
-| `hostPssKb` | {'int': 10135} |
-| `kind` | {'str': 10135} |
-| `memAvailableKb` | {'int': 10135} |
-| `memTotalKb` | {'int': 10135} |
-| `otherPssKb` | {'int': 10135} |
-| `processes` | {'int': 10135} |
-| `pssFallbackProcesses` | {'int': 10135} |
+| `chromeBrowserPssKb` | {'int': 10141} |
+| `chromeGpuPssKb` | {'int': 10141} |
+| `chromeOtherPssKb` | {'int': 10141} |
+| `chromeProcesses` | {'int': 10141} |
+| `chromeProfiles` | {'int': 10141} |
+| `chromeRendererMaxPssKb` | {'int': 10141} |
+| `chromeRendererPssKb` | {'int': 10141} |
+| `chromeRenderers` | {'int': 10141} |
+| `chromeTabs` | {'int': 10141} |
+| `chromeTabsProbedProfiles` | {'int': 10141} |
+| `chromeUtilityPssKb` | {'int': 10141} |
+| `desktopPssKb` | {'int': 10141} |
+| `hostPssKb` | {'int': 10141} |
+| `kind` | {'str': 10141} |
+| `memAvailableKb` | {'int': 10141} |
+| `memTotalKb` | {'int': 10141} |
+| `otherPssKb` | {'int': 10141} |
+| `processes` | {'int': 10141} |
+| `pssFallbackProcesses` | {'int': 10141} |
 
 ### `store_fuse_start`
 
 | key | types |
 |-----|-------|
-| `initialMountEmpty` | {'bool': 356} |
-| `kind` | {'str': 356} |
-| `source` | {'str': 356} |
+| `initialMountEmpty` | {'bool': 357} |
+| `kind` | {'str': 357} |
+| `source` | {'str': 357} |
 
 ## redaction summary
 
