@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-12T10:58:26+0100",
+  "timestamp": "2026-12-12T11:06:28+0100",
   "source": "sandbox_telemetry_parse",
   "path": "/tmp/sand-box-telemetry.log",
-  "bytes": 4550188,
-  "line_count": 10341,
+  "bytes": 4552524,
+  "line_count": 10347,
   "kind_counts": {
-    "memory_sample": 10001,
-    "store_fuse_start": 322,
+    "memory_sample": 10006,
+    "store_fuse_start": 323,
     "egress_tunnel": 13,
     "boot_stage": 4,
     "host_boot_fetch": 1
@@ -65,72 +65,72 @@
     },
     "memory_sample": {
       "chromeBrowserPssKb": {
-        "int": 10001
+        "int": 10006
       },
       "chromeGpuPssKb": {
-        "int": 10001
+        "int": 10006
       },
       "chromeOtherPssKb": {
-        "int": 10001
+        "int": 10006
       },
       "chromeProcesses": {
-        "int": 10001
+        "int": 10006
       },
       "chromeProfiles": {
-        "int": 10001
+        "int": 10006
       },
       "chromeRendererMaxPssKb": {
-        "int": 10001
+        "int": 10006
       },
       "chromeRendererPssKb": {
-        "int": 10001
+        "int": 10006
       },
       "chromeRenderers": {
-        "int": 10001
+        "int": 10006
       },
       "chromeTabs": {
-        "int": 10001
+        "int": 10006
       },
       "chromeTabsProbedProfiles": {
-        "int": 10001
+        "int": 10006
       },
       "chromeUtilityPssKb": {
-        "int": 10001
+        "int": 10006
       },
       "desktopPssKb": {
-        "int": 10001
+        "int": 10006
       },
       "hostPssKb": {
-        "int": 10001
+        "int": 10006
       },
       "kind": {
-        "str": 10001
+        "str": 10006
       },
       "memAvailableKb": {
-        "int": 10001
+        "int": 10006
       },
       "memTotalKb": {
-        "int": 10001
+        "int": 10006
       },
       "otherPssKb": {
-        "int": 10001
+        "int": 10006
       },
       "processes": {
-        "int": 10001
+        "int": 10006
       },
       "pssFallbackProcesses": {
-        "int": 10001
+        "int": 10006
       }
     },
     "store_fuse_start": {
       "initialMountEmpty": {
-        "bool": 322
+        "bool": 323
       },
       "kind": {
-        "str": 322
+        "str": 323
       },
       "source": {
-        "str": 322
+        "str": 323
       }
     }
   },
