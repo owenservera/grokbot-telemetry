@@ -1,12 +1,12 @@
-# exec_daemon_sample 2026-12-14 20:56:50 CET
+# exec_daemon_sample 2026-12-14 20:57:46 CET
 
 | pid | port | pty | display | agent | children |
 |-----|------|-----|---------|-------|----------|
 | 470 | 1337 | 1338 | :1 | ? (…) | 3 |
-| 1423507 | 14003 | 13603 | :3 | TELEMETRY-MASTER (c873572d…) | 5 |
+| 1423507 | 14003 | 13603 | :3 | TELEMETRY-MASTER (c873572d…) | 0 |
 
 ## Notes
-- Snapshot: `2026-12-14 20:56:50 CET`
-- JSONL: `/workspace/grokbot-telemetry/DATA/exec_daemon_20261214-205650.jsonl`
+- Snapshot: `2026-12-14 20:57:46 CET`
+- JSONL: `/workspace/grokbot-telemetry/DATA/exec_daemon_20261214-205746.jsonl`
 - Daemons found: 2
 - Auth tokens in argv replaced with [REDACTED]
