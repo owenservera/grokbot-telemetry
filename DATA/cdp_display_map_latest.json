@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T17:26:09+0100",
+  "timestamp": "2026-12-17T17:29:25+0100",
   "source": "cdp_display_map",
   "formula": "CDP_port = 9222 + N for display :N / chrome-profile/Fork-N (observed)",
   "live_table": [],
@@ -19,6 +19,11 @@
       "pid": 923449,
       "display": ":9",
       "display_num": 9
+    },
+    {
+      "pid": 977911,
+      "display": ":22",
+      "display_num": 22
     }
   ],
   "disk_forks": [
