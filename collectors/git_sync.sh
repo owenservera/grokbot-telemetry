@@ -14,6 +14,17 @@ flock -w 120 8 || { echo "FAIL: git_sync lock busy >120s" >&2; exit 1; }
 TS="$(date '+%Y-%m-%d %H:%M:%S %Z')"
 
 rebase_in_progress() { [[ -d .git/rebase-merge || -d .git/rebase-apply ]]; }
+# Push with bounded retry: GitHub returned transient 503 / GnuTLS handshake failures 2026-12-18 20:55-21:10 CET.
+push_retry() {
+  local d n=0
+  for d in 0 15 30; do
+    n=$((n+1))
+    if [[ $d -gt 0 ]]; then echo "push retry $n/3 in $d s" >&2; sleep "$d"; fi
+    if timeout 60 git -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=30 push -u origin HEAD:main; then return 0; fi
+  done
+  echo "FAIL: push failed after 3 attempts" >&2
+  return 1
+}
 # A leftover rebase from a prior crashed/raced run must not be committed onto (detached HEAD). Fail loudly.
 if rebase_in_progress; then
   echo "FAIL: stale rebase in progress at start; aborting it (manual check of detached commits may be needed)" >&2
@@ -78,7 +89,7 @@ if git diff --cached --quiet 2>/dev/null; then
           exit 1
         }
       fi
-      timeout 90 git -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=30 push -u origin HEAD:main
+      push_retry
       echo "Pushed via gh/git (no new commit) ($TS)"
     fi
   fi
@@ -118,7 +129,7 @@ if gh auth token >/dev/null 2>&1 || gh auth status >/dev/null 2>&1; then
     git rebase --abort 2>/dev/null || true
     exit 1
   fi
-  timeout 90 git -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=30 push -u origin HEAD:main
+  push_retry
   echo "Pushed via gh/git ($TS)"
 else
   cat <<'NOTE'
