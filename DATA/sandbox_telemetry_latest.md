@@ -1,10 +1,10 @@
-# sandbox_telemetry_parse — 2026-12-22 14:32:17 CET
-- Log: `/tmp/sand-box-telemetry.log` bytes=7640753 lines=16573
+# sandbox_telemetry_parse — 2026-12-22 14:33:36 CET
+- Log: `/tmp/sand-box-telemetry.log` bytes=7642776 lines=16577
 ## kind counts
 | kind | count |
 |------|------:|
-| `memory_sample` | 7455 |
-| `process_role_sample` | 7455 |
+| `memory_sample` | 7457 |
+| `process_role_sample` | 7457 |
 | `store_fuse_start` | 1651 |
 | `egress_tunnel` | 7 |
 | `boot_stage` | 4 |
@@ -46,50 +46,50 @@
 
 | key | types |
 |-----|-------|
-| `chromeBrowserPssKb` | {'int': 7455} |
-| `chromeGpuPssKb` | {'int': 7455} |
-| `chromeOtherPssKb` | {'int': 7455} |
-| `chromeProcesses` | {'int': 7455} |
-| `chromeProfiles` | {'int': 7455} |
-| `chromeRendererMaxPssKb` | {'int': 7455} |
-| `chromeRendererPssKb` | {'int': 7455} |
-| `chromeRenderers` | {'int': 7455} |
-| `chromeTabs` | {'int': 7455} |
-| `chromeTabsProbedProfiles` | {'int': 7455} |
-| `chromeUtilityPssKb` | {'int': 7455} |
-| `desktopPssKb` | {'int': 7455} |
-| `hostPssKb` | {'int': 7455} |
-| `kind` | {'str': 7455} |
-| `memAvailableKb` | {'int': 7455} |
-| `memTotalKb` | {'int': 7455} |
-| `otherPssKb` | {'int': 7455} |
-| `processes` | {'int': 7455} |
-| `pssFallbackProcesses` | {'int': 7455} |
+| `chromeBrowserPssKb` | {'int': 7457} |
+| `chromeGpuPssKb` | {'int': 7457} |
+| `chromeOtherPssKb` | {'int': 7457} |
+| `chromeProcesses` | {'int': 7457} |
+| `chromeProfiles` | {'int': 7457} |
+| `chromeRendererMaxPssKb` | {'int': 7457} |
+| `chromeRendererPssKb` | {'int': 7457} |
+| `chromeRenderers` | {'int': 7457} |
+| `chromeTabs` | {'int': 7457} |
+| `chromeTabsProbedProfiles` | {'int': 7457} |
+| `chromeUtilityPssKb` | {'int': 7457} |
+| `desktopPssKb` | {'int': 7457} |
+| `hostPssKb` | {'int': 7457} |
+| `kind` | {'str': 7457} |
+| `memAvailableKb` | {'int': 7457} |
+| `memTotalKb` | {'int': 7457} |
+| `otherPssKb` | {'int': 7457} |
+| `processes` | {'int': 7457} |
+| `pssFallbackProcesses` | {'int': 7457} |
 
 ### `process_role_sample`
 
 | key | types |
 |-----|-------|
-| `boundedLogProcesses` | {'int': 7455} |
-| `boundedLogPssKb` | {'int': 7455} |
-| `boxNodeOtherPssKb` | {'int': 7455} |
-| `cookiePersistPssKb` | {'int': 7455} **REDACT values** |
-| `execDaemonPrimaryPssKb` | {'int': 7455} |
-| `execDaemonWindowProcesses` | {'int': 7455} |
-| `execDaemonWindowPssKb` | {'int': 7455} |
-| `kind` | {'str': 7455} |
-| `playwrightServerPssKb` | {'int': 7455} |
-| `playwrightWorkerPssKb` | {'int': 7455} |
-| `sandHostPssKb` | {'int': 7455} |
-| `sessionSyncPssKb` | {'int': 7455} |
-| `supervisorPssKb` | {'int': 7455} |
-| `uaGovernorPssKb` | {'int': 7455} |
-| `unrecognizedNodeProcesses` | {'int': 7455} |
-| `unrecognizedNodePssKb` | {'int': 7455} |
-| `webBotAuthPssKb` | {'int': 7455} |
-| `windowRouterPssKb` | {'int': 7455} |
-| `xfcePanelPssKb` | {'int': 7455} |
-| `xvfbPssKb` | {'int': 7455} |
+| `boundedLogProcesses` | {'int': 7457} |
+| `boundedLogPssKb` | {'int': 7457} |
+| `boxNodeOtherPssKb` | {'int': 7457} |
+| `cookiePersistPssKb` | {'int': 7457} **REDACT values** |
+| `execDaemonPrimaryPssKb` | {'int': 7457} |
+| `execDaemonWindowProcesses` | {'int': 7457} |
+| `execDaemonWindowPssKb` | {'int': 7457} |
+| `kind` | {'str': 7457} |
+| `playwrightServerPssKb` | {'int': 7457} |
+| `playwrightWorkerPssKb` | {'int': 7457} |
+| `sandHostPssKb` | {'int': 7457} |
+| `sessionSyncPssKb` | {'int': 7457} |
+| `supervisorPssKb` | {'int': 7457} |
+| `uaGovernorPssKb` | {'int': 7457} |
+| `unrecognizedNodeProcesses` | {'int': 7457} |
+| `unrecognizedNodePssKb` | {'int': 7457} |
+| `webBotAuthPssKb` | {'int': 7457} |
+| `windowRouterPssKb` | {'int': 7457} |
+| `xfcePanelPssKb` | {'int': 7457} |
+| `xvfbPssKb` | {'int': 7457} |
 
 ### `store_fuse_start`
 
@@ -101,7 +101,7 @@
 
 ## redaction summary
 
-- `process_role_sample.cookiePersistPssKb` type=int seen=7455 (values omitted)
+- `process_role_sample.cookiePersistPssKb` type=int seen=7457 (values omitted)
 
 ## policy
 
