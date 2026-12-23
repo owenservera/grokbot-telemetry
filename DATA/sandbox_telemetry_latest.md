@@ -1,11 +1,11 @@
-# sandbox_telemetry_parse — 2026-12-23 08:14:48 CET
-- Log: `/tmp/sand-box-telemetry.log` bytes=8388411 lines=18182
+# sandbox_telemetry_parse — 2026-12-23 08:20:49 CET
+- Log: `/tmp/sand-box-telemetry.log` bytes=8388940 lines=18184
 ## kind counts
 | kind | count |
 |------|------:|
-| `memory_sample` | 8183 |
+| `memory_sample` | 8184 |
 | `process_role_sample` | 8183 |
-| `store_fuse_start` | 1804 |
+| `store_fuse_start` | 1805 |
 | `egress_tunnel` | 7 |
 | `boot_stage` | 4 |
 | `host_boot_fetch` | 1 |
@@ -46,25 +46,25 @@
 
 | key | types |
 |-----|-------|
-| `chromeBrowserPssKb` | {'int': 8183} |
-| `chromeGpuPssKb` | {'int': 8183} |
-| `chromeOtherPssKb` | {'int': 8183} |
-| `chromeProcesses` | {'int': 8183} |
-| `chromeProfiles` | {'int': 8183} |
-| `chromeRendererMaxPssKb` | {'int': 8183} |
-| `chromeRendererPssKb` | {'int': 8183} |
-| `chromeRenderers` | {'int': 8183} |
-| `chromeTabs` | {'int': 8183} |
-| `chromeTabsProbedProfiles` | {'int': 8183} |
-| `chromeUtilityPssKb` | {'int': 8183} |
-| `desktopPssKb` | {'int': 8183} |
-| `hostPssKb` | {'int': 8183} |
-| `kind` | {'str': 8183} |
-| `memAvailableKb` | {'int': 8183} |
-| `memTotalKb` | {'int': 8183} |
-| `otherPssKb` | {'int': 8183} |
-| `processes` | {'int': 8183} |
-| `pssFallbackProcesses` | {'int': 8183} |
+| `chromeBrowserPssKb` | {'int': 8184} |
+| `chromeGpuPssKb` | {'int': 8184} |
+| `chromeOtherPssKb` | {'int': 8184} |
+| `chromeProcesses` | {'int': 8184} |
+| `chromeProfiles` | {'int': 8184} |
+| `chromeRendererMaxPssKb` | {'int': 8184} |
+| `chromeRendererPssKb` | {'int': 8184} |
+| `chromeRenderers` | {'int': 8184} |
+| `chromeTabs` | {'int': 8184} |
+| `chromeTabsProbedProfiles` | {'int': 8184} |
+| `chromeUtilityPssKb` | {'int': 8184} |
+| `desktopPssKb` | {'int': 8184} |
+| `hostPssKb` | {'int': 8184} |
+| `kind` | {'str': 8184} |
+| `memAvailableKb` | {'int': 8184} |
+| `memTotalKb` | {'int': 8184} |
+| `otherPssKb` | {'int': 8184} |
+| `processes` | {'int': 8184} |
+| `pssFallbackProcesses` | {'int': 8184} |
 
 ### `process_role_sample`
 
@@ -95,9 +95,9 @@
 
 | key | types |
 |-----|-------|
-| `initialMountEmpty` | {'bool': 1804} |
-| `kind` | {'str': 1804} |
-| `source` | {'str': 1804} |
+| `initialMountEmpty` | {'bool': 1805} |
+| `kind` | {'str': 1805} |
+| `source` | {'str': 1805} |
 
 ## redaction summary
 
