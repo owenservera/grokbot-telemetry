@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-24T00:06:53+0100",
+  "timestamp": "2026-12-24T00:11:31+0100",
   "source": "sandbox_telemetry_parse",
   "path": "/tmp/sand-box-telemetry.log",
-  "bytes": 8400335,
-  "line_count": 18334,
+  "bytes": 8400411,
+  "line_count": 18335,
   "kind_counts": {
     "memory_sample": 8184,
     "process_role_sample": 8183,
-    "store_fuse_start": 1953,
+    "store_fuse_start": 1954,
     "egress_tunnel": 9,
     "boot_stage": 4,
     "host_boot_fetch": 1
@@ -187,13 +187,13 @@
     },
     "store_fuse_start": {
       "initialMountEmpty": {
-        "bool": 1953
+        "bool": 1954
       },
       "kind": {
-        "str": 1953
+        "str": 1954
       },
       "source": {
-        "str": 1953
+        "str": 1954
       }
     }
   },
