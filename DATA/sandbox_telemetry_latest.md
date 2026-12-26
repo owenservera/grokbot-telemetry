@@ -1,11 +1,11 @@
-# sandbox_telemetry_parse — 2026-12-26 11:00:17 CET
-- Log: `/tmp/sand-box-telemetry.log` bytes=8440235 lines=18859
+# sandbox_telemetry_parse — 2026-12-26 11:04:28 CET
+- Log: `/tmp/sand-box-telemetry.log` bytes=8440311 lines=18860
 ## kind counts
 | kind | count |
 |------|------:|
 | `memory_sample` | 8184 |
 | `process_role_sample` | 8183 |
-| `store_fuse_start` | 2478 |
+| `store_fuse_start` | 2479 |
 | `egress_tunnel` | 9 |
 | `boot_stage` | 4 |
 | `host_boot_fetch` | 1 |
@@ -95,9 +95,9 @@
 
 | key | types |
 |-----|-------|
-| `initialMountEmpty` | {'bool': 2478} |
-| `kind` | {'str': 2478} |
-| `source` | {'str': 2478} |
+| `initialMountEmpty` | {'bool': 2479} |
+| `kind` | {'str': 2479} |
+| `source` | {'str': 2479} |
 
 ## redaction summary
 
