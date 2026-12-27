@@ -1,12 +1,13 @@
-# exec_daemon_sample 2026-12-27 01:24:02 CET
+# exec_daemon_sample 2026-12-27 01:28:20 CET
 
 | pid | port | pty | display | agent | children |
 |-----|------|-----|---------|-------|----------|
 | 470 | 1337 | 1338 | :1 | ? (…) | 3 |
-| 1284575 | 14003 | 13603 | :3 | TELEMETRY-MASTER (c873572d…) | 5 |
+| 1284575 | 14003 | 13603 | :3 | TELEMETRY-MASTER (c873572d…) | 0 |
+| 1335972 | 14022 | 13622 | :22 | AION BFF · AION Chief of Staff (eaf650b7…) | 0 |
 
 ## Notes
-- Snapshot: `2026-12-27 01:24:02 CET`
-- JSONL: `/workspace/grokbot-telemetry/DATA/exec_daemon_20261227-012402.jsonl`
-- Daemons found: 2
+- Snapshot: `2026-12-27 01:28:20 CET`
+- JSONL: `/workspace/grokbot-telemetry/DATA/exec_daemon_20261227-012820.jsonl`
+- Daemons found: 3
 - Auth tokens in argv replaced with [REDACTED]
