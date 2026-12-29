@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-29T15:41:22+0100",
+  "timestamp": "2026-12-29T15:42:02+0100",
   "source": "sandbox_telemetry_parse",
   "path": "/tmp/sand-box-telemetry.log",
-  "bytes": 1683532,
+  "bytes": 1685066,
   "line_count": 2405,
   "kind_counts": {
     "memory_sample": 1086,
