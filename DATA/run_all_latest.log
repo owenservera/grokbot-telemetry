@@ -1,21 +1,17 @@
-=== run_all start 2026-12-29 12:24:59 CET ===
+=== run_all start 2026-12-29 12:31:32 CET ===
 --- running exec_daemon_sample.sh ---
-WROTE /workspace/grokbot-telemetry/DATA/exec_daemon_20261229-122459.jsonl
-SUMMARY /workspace/grokbot-telemetry/DATA/exec_daemon_latest.md
-DAEMONS 3
-6 /workspace/grokbot-telemetry/DATA/exec_daemon_20261229-122459.jsonl
-OK: exec_daemon_sample.sh
+FAIL: exec_daemon_sample.sh exit 1
 --- running cli_inventory.sh ---
-WROTE /workspace/grokbot-telemetry/DATA/cli_inventory_20261229-122500.jsonl
+WROTE /workspace/grokbot-telemetry/DATA/cli_inventory_20261229-123133.jsonl
 OK: cli_inventory.sh
 --- running sandbox_telemetry_parse.sh ---
-WROTE /workspace/grokbot-telemetry/DATA/sandbox_telemetry_20261229-122501.json
-WROTE /workspace/grokbot-telemetry/DATA/cdp_display_map_20261229-122501.json
+WROTE /workspace/grokbot-telemetry/DATA/sandbox_telemetry_20261229-123135.json
+WROTE /workspace/grokbot-telemetry/DATA/cdp_display_map_20261229-123135.json
 WROTE /workspace/grokbot-telemetry/DATA/sandbox_telemetry_latest.md
 WROTE /workspace/grokbot-telemetry/DATA/cdp_display_map_latest.md
-WROTE /workspace/grokbot-telemetry/DIFFS/20261229-122501-sandbox-telemetry-summary.md
-KINDS {'memory_sample': 958, 'process_role_sample': 958, 'store_fuse_start': 192, 'boot_stage': 4, 'egress_tunnel': 3, 'host_boot_fetch': 1}
+WROTE /workspace/grokbot-telemetry/DIFFS/20261229-123135-sandbox-telemetry-summary.md
+KINDS {'memory_sample': 964, 'process_role_sample': 964, 'store_fuse_start': 193, 'boot_stage': 4, 'egress_tunnel': 3, 'host_boot_fetch': 1}
 CDP_ROWS 0
-DONE 2026-12-29 12:25:01 CET
+DONE 2026-12-29 12:31:35 CET
 OK: sandbox_telemetry_parse.sh
-=== run_all end 2026-12-29 12:25:02 CET fail=0 ===
+=== run_all end 2026-12-29 12:31:35 CET fail=1 ===
