@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-30T12:24:34+0100",
+  "timestamp": "2026-12-30T12:25:27+0100",
   "source": "sandbox_telemetry_parse",
   "path": "/tmp/sand-box-telemetry.log",
-  "bytes": 3087287,
-  "line_count": 4381,
+  "bytes": 3088821,
+  "line_count": 4383,
   "kind_counts": {
-    "memory_sample": 1993,
-    "process_role_sample": 1993,
+    "memory_sample": 1994,
+    "process_role_sample": 1994,
     "store_fuse_start": 387,
     "boot_stage": 4,
     "egress_tunnel": 3,
@@ -66,207 +66,207 @@
     },
     "memory_sample": {
       "chromeBrowserPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "chromeGpuPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "chromeOtherPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "chromeProcesses": {
-        "int": 1993
+        "int": 1994
       },
       "chromeProfiles": {
-        "int": 1993
+        "int": 1994
       },
       "chromeRendererMaxPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "chromeRendererPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "chromeRenderers": {
-        "int": 1993
+        "int": 1994
       },
       "chromeTabs": {
-        "int": 1993
+        "int": 1994
       },
       "chromeTabsProbedProfiles": {
-        "int": 1993
+        "int": 1994
       },
       "chromeUtilityPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "desktopPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "hostPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "initMode": {
-        "str": 1993
+        "str": 1994
       },
       "kind": {
-        "str": 1993
+        "str": 1994
       },
       "memAvailableKb": {
-        "int": 1993
+        "int": 1994
       },
       "memTotalKb": {
-        "int": 1993
+        "int": 1994
       },
       "memoryTuning": {
-        "bool": 1993
+        "bool": 1994
       },
       "otherPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "processes": {
-        "int": 1993
+        "int": 1994
       },
       "pssFallbackProcesses": {
-        "int": 1993
+        "int": 1994
       },
       "pssShmemKb": {
-        "int": 1993
+        "int": 1994
       },
       "shmemKb": {
-        "int": 1993
+        "int": 1994
       },
       "systemdProcesses": {
-        "int": 1993
+        "int": 1994
       },
       "systemdPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "tmpfsDevShmKb": {
-        "int": 1993
+        "int": 1994
       },
       "tmpfsOtherKb": {
-        "int": 1993
+        "int": 1994
       },
       "tmpfsRunKb": {
-        "int": 1993
+        "int": 1994
       },
       "tmpfsRunUserKb": {
-        "int": 1993
+        "int": 1994
       },
       "tmpfsTailnetKb": {
-        "int": 1993
+        "int": 1994
       },
       "tmpfsTotalUsedKb": {
-        "int": 1993
+        "int": 1994
       }
     },
     "process_role_sample": {
       "boundedLogProcesses": {
-        "int": 1993
+        "int": 1994
       },
       "boundedLogPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "boxNodeOtherPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "boxSystemPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "cookiePersistPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "daemonSupervisorPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "desktopOtherPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "egressTunnelPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "execDaemonPrimaryPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "execDaemonWindowProcesses": {
-        "int": 1993
+        "int": 1994
       },
       "execDaemonWindowPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "exitWatchPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "kind": {
-        "str": 1993
+        "str": 1994
       },
       "memoryTuning": {
-        "bool": 1993
+        "bool": 1994
       },
       "memoryWatchPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "picomPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "playwrightServerPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "playwrightWorkerPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "sandHostPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "sessionSyncPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "storeFusePssKb": {
-        "int": 1993
+        "int": 1994
       },
       "supervisorPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "systemdJournaldPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "systemdOtherPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "trustAnchorsPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "uaGovernorPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "unrecognizedNodeProcesses": {
-        "int": 1993
+        "int": 1994
       },
       "unrecognizedNodePssKb": {
-        "int": 1993
+        "int": 1994
       },
       "unrecognizedOtherPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "webBotAuthPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "websockifyPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "windowRouterPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "x11vncPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "xfcePanelPssKb": {
-        "int": 1993
+        "int": 1994
       },
       "xfwm4PssKb": {
-        "int": 1993
+        "int": 1994
       },
       "xvfbPssKb": {
-        "int": 1993
+        "int": 1994
       }
     },
     "store_fuse_start": {
@@ -298,7 +298,7 @@
       "kind": "process_role_sample",
       "key": "cookiePersistPssKb",
       "value_type": "int",
-      "seen": 1993
+      "seen": 1994
     }
   ],
   "redaction_policy": [
