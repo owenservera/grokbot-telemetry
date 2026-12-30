@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-30T12:09:08+0100",
+  "timestamp": "2026-12-30T12:10:32+0100",
   "source": "sandbox_telemetry_parse",
   "path": "/tmp/sand-box-telemetry.log",
-  "bytes": 3064210,
-  "line_count": 4350,
+  "bytes": 3065743,
+  "line_count": 4352,
   "kind_counts": {
-    "memory_sample": 1978,
-    "process_role_sample": 1978,
+    "memory_sample": 1979,
+    "process_role_sample": 1979,
     "store_fuse_start": 386,
     "boot_stage": 4,
     "egress_tunnel": 3,
@@ -66,207 +66,207 @@
     },
     "memory_sample": {
       "chromeBrowserPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "chromeGpuPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "chromeOtherPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "chromeProcesses": {
-        "int": 1978
+        "int": 1979
       },
       "chromeProfiles": {
-        "int": 1978
+        "int": 1979
       },
       "chromeRendererMaxPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "chromeRendererPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "chromeRenderers": {
-        "int": 1978
+        "int": 1979
       },
       "chromeTabs": {
-        "int": 1978
+        "int": 1979
       },
       "chromeTabsProbedProfiles": {
-        "int": 1978
+        "int": 1979
       },
       "chromeUtilityPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "desktopPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "hostPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "initMode": {
-        "str": 1978
+        "str": 1979
       },
       "kind": {
-        "str": 1978
+        "str": 1979
       },
       "memAvailableKb": {
-        "int": 1978
+        "int": 1979
       },
       "memTotalKb": {
-        "int": 1978
+        "int": 1979
       },
       "memoryTuning": {
-        "bool": 1978
+        "bool": 1979
       },
       "otherPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "processes": {
-        "int": 1978
+        "int": 1979
       },
       "pssFallbackProcesses": {
-        "int": 1978
+        "int": 1979
       },
       "pssShmemKb": {
-        "int": 1978
+        "int": 1979
       },
       "shmemKb": {
-        "int": 1978
+        "int": 1979
       },
       "systemdProcesses": {
-        "int": 1978
+        "int": 1979
       },
       "systemdPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "tmpfsDevShmKb": {
-        "int": 1978
+        "int": 1979
       },
       "tmpfsOtherKb": {
-        "int": 1978
+        "int": 1979
       },
       "tmpfsRunKb": {
-        "int": 1978
+        "int": 1979
       },
       "tmpfsRunUserKb": {
-        "int": 1978
+        "int": 1979
       },
       "tmpfsTailnetKb": {
-        "int": 1978
+        "int": 1979
       },
       "tmpfsTotalUsedKb": {
-        "int": 1978
+        "int": 1979
       }
     },
     "process_role_sample": {
       "boundedLogProcesses": {
-        "int": 1978
+        "int": 1979
       },
       "boundedLogPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "boxNodeOtherPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "boxSystemPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "cookiePersistPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "daemonSupervisorPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "desktopOtherPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "egressTunnelPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "execDaemonPrimaryPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "execDaemonWindowProcesses": {
-        "int": 1978
+        "int": 1979
       },
       "execDaemonWindowPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "exitWatchPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "kind": {
-        "str": 1978
+        "str": 1979
       },
       "memoryTuning": {
-        "bool": 1978
+        "bool": 1979
       },
       "memoryWatchPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "picomPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "playwrightServerPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "playwrightWorkerPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "sandHostPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "sessionSyncPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "storeFusePssKb": {
-        "int": 1978
+        "int": 1979
       },
       "supervisorPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "systemdJournaldPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "systemdOtherPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "trustAnchorsPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "uaGovernorPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "unrecognizedNodeProcesses": {
-        "int": 1978
+        "int": 1979
       },
       "unrecognizedNodePssKb": {
-        "int": 1978
+        "int": 1979
       },
       "unrecognizedOtherPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "webBotAuthPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "websockifyPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "windowRouterPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "x11vncPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "xfcePanelPssKb": {
-        "int": 1978
+        "int": 1979
       },
       "xfwm4PssKb": {
-        "int": 1978
+        "int": 1979
       },
       "xvfbPssKb": {
-        "int": 1978
+        "int": 1979
       }
     },
     "store_fuse_start": {
@@ -298,7 +298,7 @@
       "kind": "process_role_sample",
       "key": "cookiePersistPssKb",
       "value_type": "int",
-      "seen": 1978
+      "seen": 1979
     }
   ],
   "redaction_policy": [
