@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-30T07:03:43+0100",
+  "timestamp": "2026-12-30T07:06:09+0100",
   "source": "sandbox_telemetry_parse",
   "path": "/tmp/sand-box-telemetry.log",
-  "bytes": 2735522,
-  "line_count": 3881,
+  "bytes": 2740127,
+  "line_count": 3887,
   "kind_counts": {
-    "memory_sample": 1766,
-    "process_role_sample": 1766,
+    "memory_sample": 1769,
+    "process_role_sample": 1769,
     "store_fuse_start": 341,
     "boot_stage": 4,
     "egress_tunnel": 3,
@@ -66,207 +66,207 @@
     },
     "memory_sample": {
       "chromeBrowserPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "chromeGpuPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "chromeOtherPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "chromeProcesses": {
-        "int": 1766
+        "int": 1769
       },
       "chromeProfiles": {
-        "int": 1766
+        "int": 1769
       },
       "chromeRendererMaxPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "chromeRendererPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "chromeRenderers": {
-        "int": 1766
+        "int": 1769
       },
       "chromeTabs": {
-        "int": 1766
+        "int": 1769
       },
       "chromeTabsProbedProfiles": {
-        "int": 1766
+        "int": 1769
       },
       "chromeUtilityPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "desktopPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "hostPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "initMode": {
-        "str": 1766
+        "str": 1769
       },
       "kind": {
-        "str": 1766
+        "str": 1769
       },
       "memAvailableKb": {
-        "int": 1766
+        "int": 1769
       },
       "memTotalKb": {
-        "int": 1766
+        "int": 1769
       },
       "memoryTuning": {
-        "bool": 1766
+        "bool": 1769
       },
       "otherPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "processes": {
-        "int": 1766
+        "int": 1769
       },
       "pssFallbackProcesses": {
-        "int": 1766
+        "int": 1769
       },
       "pssShmemKb": {
-        "int": 1766
+        "int": 1769
       },
       "shmemKb": {
-        "int": 1766
+        "int": 1769
       },
       "systemdProcesses": {
-        "int": 1766
+        "int": 1769
       },
       "systemdPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "tmpfsDevShmKb": {
-        "int": 1766
+        "int": 1769
       },
       "tmpfsOtherKb": {
-        "int": 1766
+        "int": 1769
       },
       "tmpfsRunKb": {
-        "int": 1766
+        "int": 1769
       },
       "tmpfsRunUserKb": {
-        "int": 1766
+        "int": 1769
       },
       "tmpfsTailnetKb": {
-        "int": 1766
+        "int": 1769
       },
       "tmpfsTotalUsedKb": {
-        "int": 1766
+        "int": 1769
       }
     },
     "process_role_sample": {
       "boundedLogProcesses": {
-        "int": 1766
+        "int": 1769
       },
       "boundedLogPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "boxNodeOtherPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "boxSystemPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "cookiePersistPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "daemonSupervisorPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "desktopOtherPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "egressTunnelPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "execDaemonPrimaryPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "execDaemonWindowProcesses": {
-        "int": 1766
+        "int": 1769
       },
       "execDaemonWindowPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "exitWatchPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "kind": {
-        "str": 1766
+        "str": 1769
       },
       "memoryTuning": {
-        "bool": 1766
+        "bool": 1769
       },
       "memoryWatchPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "picomPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "playwrightServerPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "playwrightWorkerPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "sandHostPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "sessionSyncPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "storeFusePssKb": {
-        "int": 1766
+        "int": 1769
       },
       "supervisorPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "systemdJournaldPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "systemdOtherPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "trustAnchorsPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "uaGovernorPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "unrecognizedNodeProcesses": {
-        "int": 1766
+        "int": 1769
       },
       "unrecognizedNodePssKb": {
-        "int": 1766
+        "int": 1769
       },
       "unrecognizedOtherPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "webBotAuthPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "websockifyPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "windowRouterPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "x11vncPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "xfcePanelPssKb": {
-        "int": 1766
+        "int": 1769
       },
       "xfwm4PssKb": {
-        "int": 1766
+        "int": 1769
       },
       "xvfbPssKb": {
-        "int": 1766
+        "int": 1769
       }
     },
     "store_fuse_start": {
@@ -298,7 +298,7 @@
       "kind": "process_role_sample",
       "key": "cookiePersistPssKb",
       "value_type": "int",
-      "seen": 1766
+      "seen": 1769
     }
   ],
   "redaction_policy": [
