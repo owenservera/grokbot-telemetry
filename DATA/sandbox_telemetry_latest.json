@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-30T12:47:43+0100",
+  "timestamp": "2026-12-30T12:49:27+0100",
   "source": "sandbox_telemetry_parse",
   "path": "/tmp/sand-box-telemetry.log",
-  "bytes": 3118133,
-  "line_count": 4423,
+  "bytes": 3121199,
+  "line_count": 4427,
   "kind_counts": {
-    "memory_sample": 2013,
-    "process_role_sample": 2013,
+    "memory_sample": 2015,
+    "process_role_sample": 2015,
     "store_fuse_start": 389,
     "boot_stage": 4,
     "egress_tunnel": 3,
@@ -66,207 +66,207 @@
     },
     "memory_sample": {
       "chromeBrowserPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "chromeGpuPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "chromeOtherPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "chromeProcesses": {
-        "int": 2013
+        "int": 2015
       },
       "chromeProfiles": {
-        "int": 2013
+        "int": 2015
       },
       "chromeRendererMaxPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "chromeRendererPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "chromeRenderers": {
-        "int": 2013
+        "int": 2015
       },
       "chromeTabs": {
-        "int": 2013
+        "int": 2015
       },
       "chromeTabsProbedProfiles": {
-        "int": 2013
+        "int": 2015
       },
       "chromeUtilityPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "desktopPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "hostPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "initMode": {
-        "str": 2013
+        "str": 2015
       },
       "kind": {
-        "str": 2013
+        "str": 2015
       },
       "memAvailableKb": {
-        "int": 2013
+        "int": 2015
       },
       "memTotalKb": {
-        "int": 2013
+        "int": 2015
       },
       "memoryTuning": {
-        "bool": 2013
+        "bool": 2015
       },
       "otherPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "processes": {
-        "int": 2013
+        "int": 2015
       },
       "pssFallbackProcesses": {
-        "int": 2013
+        "int": 2015
       },
       "pssShmemKb": {
-        "int": 2013
+        "int": 2015
       },
       "shmemKb": {
-        "int": 2013
+        "int": 2015
       },
       "systemdProcesses": {
-        "int": 2013
+        "int": 2015
       },
       "systemdPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "tmpfsDevShmKb": {
-        "int": 2013
+        "int": 2015
       },
       "tmpfsOtherKb": {
-        "int": 2013
+        "int": 2015
       },
       "tmpfsRunKb": {
-        "int": 2013
+        "int": 2015
       },
       "tmpfsRunUserKb": {
-        "int": 2013
+        "int": 2015
       },
       "tmpfsTailnetKb": {
-        "int": 2013
+        "int": 2015
       },
       "tmpfsTotalUsedKb": {
-        "int": 2013
+        "int": 2015
       }
     },
     "process_role_sample": {
       "boundedLogProcesses": {
-        "int": 2013
+        "int": 2015
       },
       "boundedLogPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "boxNodeOtherPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "boxSystemPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "cookiePersistPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "daemonSupervisorPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "desktopOtherPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "egressTunnelPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "execDaemonPrimaryPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "execDaemonWindowProcesses": {
-        "int": 2013
+        "int": 2015
       },
       "execDaemonWindowPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "exitWatchPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "kind": {
-        "str": 2013
+        "str": 2015
       },
       "memoryTuning": {
-        "bool": 2013
+        "bool": 2015
       },
       "memoryWatchPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "picomPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "playwrightServerPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "playwrightWorkerPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "sandHostPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "sessionSyncPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "storeFusePssKb": {
-        "int": 2013
+        "int": 2015
       },
       "supervisorPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "systemdJournaldPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "systemdOtherPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "trustAnchorsPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "uaGovernorPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "unrecognizedNodeProcesses": {
-        "int": 2013
+        "int": 2015
       },
       "unrecognizedNodePssKb": {
-        "int": 2013
+        "int": 2015
       },
       "unrecognizedOtherPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "webBotAuthPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "websockifyPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "windowRouterPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "x11vncPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "xfcePanelPssKb": {
-        "int": 2013
+        "int": 2015
       },
       "xfwm4PssKb": {
-        "int": 2013
+        "int": 2015
       },
       "xvfbPssKb": {
-        "int": 2013
+        "int": 2015
       }
     },
     "store_fuse_start": {
@@ -298,7 +298,7 @@
       "kind": "process_role_sample",
       "key": "cookiePersistPssKb",
       "value_type": "int",
-      "seen": 2013
+      "seen": 2015
     }
   ],
   "redaction_policy": [
