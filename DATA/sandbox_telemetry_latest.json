@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-30T12:30:33+0100",
+  "timestamp": "2026-12-30T12:34:52+0100",
   "source": "sandbox_telemetry_parse",
   "path": "/tmp/sand-box-telemetry.log",
-  "bytes": 3096499,
-  "line_count": 4393,
+  "bytes": 3102643,
+  "line_count": 4401,
   "kind_counts": {
-    "memory_sample": 1999,
-    "process_role_sample": 1999,
+    "memory_sample": 2003,
+    "process_role_sample": 2003,
     "store_fuse_start": 387,
     "boot_stage": 4,
     "egress_tunnel": 3,
@@ -66,207 +66,207 @@
     },
     "memory_sample": {
       "chromeBrowserPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "chromeGpuPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "chromeOtherPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "chromeProcesses": {
-        "int": 1999
+        "int": 2003
       },
       "chromeProfiles": {
-        "int": 1999
+        "int": 2003
       },
       "chromeRendererMaxPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "chromeRendererPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "chromeRenderers": {
-        "int": 1999
+        "int": 2003
       },
       "chromeTabs": {
-        "int": 1999
+        "int": 2003
       },
       "chromeTabsProbedProfiles": {
-        "int": 1999
+        "int": 2003
       },
       "chromeUtilityPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "desktopPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "hostPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "initMode": {
-        "str": 1999
+        "str": 2003
       },
       "kind": {
-        "str": 1999
+        "str": 2003
       },
       "memAvailableKb": {
-        "int": 1999
+        "int": 2003
       },
       "memTotalKb": {
-        "int": 1999
+        "int": 2003
       },
       "memoryTuning": {
-        "bool": 1999
+        "bool": 2003
       },
       "otherPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "processes": {
-        "int": 1999
+        "int": 2003
       },
       "pssFallbackProcesses": {
-        "int": 1999
+        "int": 2003
       },
       "pssShmemKb": {
-        "int": 1999
+        "int": 2003
       },
       "shmemKb": {
-        "int": 1999
+        "int": 2003
       },
       "systemdProcesses": {
-        "int": 1999
+        "int": 2003
       },
       "systemdPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "tmpfsDevShmKb": {
-        "int": 1999
+        "int": 2003
       },
       "tmpfsOtherKb": {
-        "int": 1999
+        "int": 2003
       },
       "tmpfsRunKb": {
-        "int": 1999
+        "int": 2003
       },
       "tmpfsRunUserKb": {
-        "int": 1999
+        "int": 2003
       },
       "tmpfsTailnetKb": {
-        "int": 1999
+        "int": 2003
       },
       "tmpfsTotalUsedKb": {
-        "int": 1999
+        "int": 2003
       }
     },
     "process_role_sample": {
       "boundedLogProcesses": {
-        "int": 1999
+        "int": 2003
       },
       "boundedLogPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "boxNodeOtherPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "boxSystemPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "cookiePersistPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "daemonSupervisorPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "desktopOtherPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "egressTunnelPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "execDaemonPrimaryPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "execDaemonWindowProcesses": {
-        "int": 1999
+        "int": 2003
       },
       "execDaemonWindowPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "exitWatchPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "kind": {
-        "str": 1999
+        "str": 2003
       },
       "memoryTuning": {
-        "bool": 1999
+        "bool": 2003
       },
       "memoryWatchPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "picomPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "playwrightServerPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "playwrightWorkerPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "sandHostPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "sessionSyncPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "storeFusePssKb": {
-        "int": 1999
+        "int": 2003
       },
       "supervisorPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "systemdJournaldPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "systemdOtherPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "trustAnchorsPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "uaGovernorPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "unrecognizedNodeProcesses": {
-        "int": 1999
+        "int": 2003
       },
       "unrecognizedNodePssKb": {
-        "int": 1999
+        "int": 2003
       },
       "unrecognizedOtherPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "webBotAuthPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "websockifyPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "windowRouterPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "x11vncPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "xfcePanelPssKb": {
-        "int": 1999
+        "int": 2003
       },
       "xfwm4PssKb": {
-        "int": 1999
+        "int": 2003
       },
       "xvfbPssKb": {
-        "int": 1999
+        "int": 2003
       }
     },
     "store_fuse_start": {
@@ -298,7 +298,7 @@
       "kind": "process_role_sample",
       "key": "cookiePersistPssKb",
       "value_type": "int",
-      "seen": 1999
+      "seen": 2003
     }
   ],
   "redaction_policy": [
