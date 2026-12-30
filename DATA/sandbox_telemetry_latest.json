@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-30T12:52:26+0100",
+  "timestamp": "2026-12-30T12:54:37+0100",
   "source": "sandbox_telemetry_parse",
   "path": "/tmp/sand-box-telemetry.log",
-  "bytes": 3124340,
-  "line_count": 4432,
+  "bytes": 3128937,
+  "line_count": 4436,
   "kind_counts": {
-    "memory_sample": 2017,
-    "process_role_sample": 2017,
+    "memory_sample": 2019,
+    "process_role_sample": 2019,
     "store_fuse_start": 390,
     "boot_stage": 4,
     "egress_tunnel": 3,
@@ -66,207 +66,207 @@
     },
     "memory_sample": {
       "chromeBrowserPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "chromeGpuPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "chromeOtherPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "chromeProcesses": {
-        "int": 2017
+        "int": 2019
       },
       "chromeProfiles": {
-        "int": 2017
+        "int": 2019
       },
       "chromeRendererMaxPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "chromeRendererPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "chromeRenderers": {
-        "int": 2017
+        "int": 2019
       },
       "chromeTabs": {
-        "int": 2017
+        "int": 2019
       },
       "chromeTabsProbedProfiles": {
-        "int": 2017
+        "int": 2019
       },
       "chromeUtilityPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "desktopPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "hostPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "initMode": {
-        "str": 2017
+        "str": 2019
       },
       "kind": {
-        "str": 2017
+        "str": 2019
       },
       "memAvailableKb": {
-        "int": 2017
+        "int": 2019
       },
       "memTotalKb": {
-        "int": 2017
+        "int": 2019
       },
       "memoryTuning": {
-        "bool": 2017
+        "bool": 2019
       },
       "otherPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "processes": {
-        "int": 2017
+        "int": 2019
       },
       "pssFallbackProcesses": {
-        "int": 2017
+        "int": 2019
       },
       "pssShmemKb": {
-        "int": 2017
+        "int": 2019
       },
       "shmemKb": {
-        "int": 2017
+        "int": 2019
       },
       "systemdProcesses": {
-        "int": 2017
+        "int": 2019
       },
       "systemdPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "tmpfsDevShmKb": {
-        "int": 2017
+        "int": 2019
       },
       "tmpfsOtherKb": {
-        "int": 2017
+        "int": 2019
       },
       "tmpfsRunKb": {
-        "int": 2017
+        "int": 2019
       },
       "tmpfsRunUserKb": {
-        "int": 2017
+        "int": 2019
       },
       "tmpfsTailnetKb": {
-        "int": 2017
+        "int": 2019
       },
       "tmpfsTotalUsedKb": {
-        "int": 2017
+        "int": 2019
       }
     },
     "process_role_sample": {
       "boundedLogProcesses": {
-        "int": 2017
+        "int": 2019
       },
       "boundedLogPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "boxNodeOtherPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "boxSystemPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "cookiePersistPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "daemonSupervisorPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "desktopOtherPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "egressTunnelPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "execDaemonPrimaryPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "execDaemonWindowProcesses": {
-        "int": 2017
+        "int": 2019
       },
       "execDaemonWindowPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "exitWatchPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "kind": {
-        "str": 2017
+        "str": 2019
       },
       "memoryTuning": {
-        "bool": 2017
+        "bool": 2019
       },
       "memoryWatchPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "picomPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "playwrightServerPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "playwrightWorkerPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "sandHostPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "sessionSyncPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "storeFusePssKb": {
-        "int": 2017
+        "int": 2019
       },
       "supervisorPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "systemdJournaldPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "systemdOtherPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "trustAnchorsPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "uaGovernorPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "unrecognizedNodeProcesses": {
-        "int": 2017
+        "int": 2019
       },
       "unrecognizedNodePssKb": {
-        "int": 2017
+        "int": 2019
       },
       "unrecognizedOtherPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "webBotAuthPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "websockifyPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "windowRouterPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "x11vncPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "xfcePanelPssKb": {
-        "int": 2017
+        "int": 2019
       },
       "xfwm4PssKb": {
-        "int": 2017
+        "int": 2019
       },
       "xvfbPssKb": {
-        "int": 2017
+        "int": 2019
       }
     },
     "store_fuse_start": {
@@ -298,7 +298,7 @@
       "kind": "process_role_sample",
       "key": "cookiePersistPssKb",
       "value_type": "int",
-      "seen": 2017
+      "seen": 2019
     }
   ],
   "redaction_policy": [
