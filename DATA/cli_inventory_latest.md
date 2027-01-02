@@ -1,4 +1,4 @@
-# safe inventory 2027-01-02 07:50:43 CET
+# safe inventory 2027-01-02 07:54:33 CET
 | cli | path | version |
 |-----|------|---------|
 | bash | `/usr/bin/bash` | GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)  |
